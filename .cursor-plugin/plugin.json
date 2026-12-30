@@ -1,0 +1,19 @@
+{
+  "name": "devic-platform",
+  "displayName": "Devic Platform",
+  "version": "1.0.0",
+  "description": "Build and operate AI agents on Devic from Cursor: agents, assistants, knowledge documents, tools, integrations, triggers and projects.",
+  "author": {
+    "name": "Devic",
+    "email": "info@devic.ai"
+  },
+  "license": "MIT",
+  "keywords": [
+    "devic",
+    "ai-agents",
+    "mcp",
+    "assistants",
+    "integrations"
+  ],
+  "logo": "assets/logo.png"
+}
